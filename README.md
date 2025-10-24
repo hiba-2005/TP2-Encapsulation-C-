@@ -42,7 +42,8 @@ Créer une classe `Etudiant` qui encapsule les données d’un étudiant et perm
   <img src="image/Exercice1.jpg" alt="Résultat Exercice 1" width="1000"/>
   <p><em>Figure 2 — Résultat Exercice 1</em></p>
 </div>
-# Exercice 2 — Association : Étudiant et Filière
+
+##  Exercice 2 — Association : Étudiant et Filière
 
 ## Objectif pédagogique
 
